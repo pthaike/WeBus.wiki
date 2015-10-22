@@ -1,3 +1,5 @@
+![Webus log](https://github.com/pthaike/WeBus/blob/master/imgs/webus.png)
+
 Welcome to the WeBus wiki!
 ##Client
 [WeBus Client Source](https://github.com/pthaike/WeBus)
