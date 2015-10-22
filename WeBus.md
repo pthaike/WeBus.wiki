@@ -39,7 +39,7 @@
 ###拥堵查询
 ![Crowd Serach](https://github.com/pthaike/WeBus/blob/master/imgs/8.jpg)
 
-其中左边为查询公交路线的站点情况，右边为每趟公交路线每天从6点到24点的公交车上人数拥堵情况，为用户提供实时的信息来安排出行
+其中左边为查询公交路线的站点情况，右边为每趟公交路线每天从6点到24点的公交车上人数拥堵情况，我们系统对一周的各天情况给出不同的拥堵情况，为用户提供实时的信息来安排出行
 
 ###信息公告
 ![Crowd Serach](https://github.com/pthaike/WeBus/blob/master/imgs/9.jpg)
