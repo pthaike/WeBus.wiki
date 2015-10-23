@@ -9,7 +9,7 @@
 + 用户信息，绑定交通卡
 
 ##首页
-![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/1.jpg)
+![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/1.png)
 ##用户界面
 ![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/2.jpg)
 ![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/3.jpg)
