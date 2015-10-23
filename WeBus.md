@@ -1,7 +1,7 @@
 #WeBus客户端运行实例 ![logo](https://github.com/pthaike/WeBus/blob/master/imgs/webus_small.png)
 ## 功能
 
->+ 地图路线查询：公交查询，驾车查询，步行查询，用的是百度地图
+>+ 地图路线查询：公交查询，驾车查询，步行查询
 >+ 查询公交上的拥挤情况
 >+ 信息通告
 >+ 用户评论
