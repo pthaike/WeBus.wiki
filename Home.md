@@ -1,4 +1,4 @@
-![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/1.png)
+![](https://github.com/pthaike/WeBus/blob/master/imgs/1.png)
 
 ##Client
 [WeBus 客户端运行实例(点击可查看)](https://github.com/pthaike/WeBus/wiki/WeBus)
