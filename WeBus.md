@@ -1,4 +1,4 @@
-#WeBus客户端运行实例![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/webus_small.png)
+#![logo](https://github.com/pthaike/WeBus/blob/master/imgs/webus_small.png)WeBus客户端运行实例
 ## 功能
 
 + 地图路线查询：公交查询，驾车查询，步行查询，用的是百度地图
