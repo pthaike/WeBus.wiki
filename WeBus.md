@@ -1,12 +1,12 @@
 #WeBus客户端运行实例 ![logo](https://github.com/pthaike/WeBus/blob/master/imgs/webus_small.png)
 ## 功能
 
-+ 地图路线查询：公交查询，驾车查询，步行查询，用的是百度地图
-+ 公交路线拥挤情况，包括车上人的拥挤和公交路线的拥挤
-+ 信息通告
-+ 用户评论
-+ 灾害天气提醒
-+ 用户信息，绑定交通卡
+>+ 地图路线查询：公交查询，驾车查询，步行查询，用的是百度地图
+>+ 公交路线拥挤情况，包括车上人的拥挤和公交路线的拥挤
+>+ 信息通告
+>+ 用户评论
+>+ 灾害天气提醒
+>+ 用户信息，绑定交通卡
 
 ##首页
 ![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/1.png)
