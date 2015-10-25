@@ -1,4 +1,4 @@
-![](https://github.com/pthaike/WeBus/blob/master/imgs/home.jpg)
+![](https://github.com/pthaike/WeBus/blob/master/imgs/home.png)
 
 ##客户端
 >[WeBus 客户端运行实例(点击可查看)](https://github.com/pthaike/WeBus/wiki/WeBus)
