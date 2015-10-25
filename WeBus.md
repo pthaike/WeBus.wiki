@@ -10,7 +10,7 @@
 ![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/home.png)
 
 ##公交路线查询
-功能：查询任意两个地点的公交路线，提供简洁的用户界面，并可以查看公交预计到达时间
+>功能：查询任意两个地点的公交路线，提供简洁的用户界面，并可以查看公交预计到达时间
 
 ![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/line.png)
 
@@ -19,13 +19,13 @@
 ![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/3.jpg)
 
 ###路线详情查询
-功能：查看详细公交路线方案，地图上显示用户应该在哪里搭乘和在哪里换乘
+>功能：查看详细公交路线方案，地图上显示用户应该在哪里搭乘和在哪里换乘
 ![Drive Line Search](https://github.com/pthaike/WeBus/blob/master/imgs/detail.png)
 
 点击地图上的“->”箭头，地图上显示从静安寺到达静安寺站的行走方案
 
 ###路线拥挤查询
-功能：提供给用户路线和站点拥挤度的查询
+>功能：提供给用户路线和站点拥挤度的查询
 >+ 路线上每个站点车上的拥挤程度
 >+ 根据每天日期（周一到周日）提供相应的数据，6点到24点每个时间段路线上的拥挤度
 
@@ -42,7 +42,7 @@
 
 
 ###用户注册登录
-功能：提供用户注册登录
+>功能：提供用户注册登录
 >+ 管理用户的评论信息和公交卡信息，根据用户的乘车习惯，为其推荐路线。
 >+ 防止用户的垃圾评论，对于发布垃圾广告和垃圾信息的用户，注销其账户。
 
@@ -51,7 +51,7 @@
 
 
 ###公告信息查看
-功能：为公交调度部门提供接口来进行信息发布，用户可以浏览信息得到公交的调整情况
+>功能：为公交调度部门提供接口来进行信息发布，用户可以浏览信息得到公交的调整情况
 
 ![Notice](https://github.com/pthaike/WeBus/blob/master/imgs/8.jpg)
 
