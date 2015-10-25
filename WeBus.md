@@ -7,7 +7,7 @@
 >+ 用户信息：账号管理、绑定交通卡和查询
 
 ##首页
-![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/home.jpg)
+![User Interface](https://github.com/pthaike/WeBus/blob/master/imgs/home.png)
 
 ##公交路线查询
 功能：查询任意两个地点的公交路线，提供简洁的用户界面，并可以查看公交预计到达时间
